@@ -5,8 +5,9 @@ const blogsContainer = document.getElementById("blogsContainer");
 const Addbtn = document.getElementById("Addbtn");
 const updateBtn = document.getElementById("updateBtn");
 
-const BASE_URL = "http://localhost:3000";
+// const BASE_URL = "http://localhost:3000";
 
+const BASE_URL = "https://blog-backend-production-3b1f.up.railway.app";
 let arr = [];
 
 function snackbar(msg, icon) {
